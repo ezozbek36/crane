@@ -76,6 +76,7 @@ let
       buildTrunkPackage = callPackage ./buildTrunkPackage.nix { };
       cargoAudit = callPackage ./cargoAudit.nix { };
       cargoBuild = callPackage ./cargoBuild.nix { };
+      cargoCheck = callPackage ./cargoCheck.nix { };
       cargoClippy = callPackage ./cargoClippy.nix { };
       cargoDeny = callPackage ./cargoDeny.nix { };
       cargoDoc = callPackage ./cargoDoc.nix { };
